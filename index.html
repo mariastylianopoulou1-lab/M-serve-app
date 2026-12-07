@@ -1,0 +1,606 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M-Serve | Τεχνική Υποστήριξη & Συντήρηση</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Κεφαλίδα -->
+    <header class="header">
+
+        <div class="logo">
+            <img src="./logo.png.png" alt="Λογότυπο M-Serve">
+
+            <div class="logo-text">
+                <h2>M-Serve</h2>
+                <p>ΤΕΧΝΙΚΗ ΥΠΟΣΤΗΡΙΞΗ &<br>ΣΥΝΤΗΡΗΣΗ</p>
+            </div>
+        </div>
+
+        <button class="menu-button" id="menuButton" aria-label="Μενού">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+    <!-- Αρχική οθόνη -->
+    <main class="page home-container" id="page-home">
+
+       <!-- Αναζήτηση -->
+<div class="search-container">
+    <i data-lucide="search" class="search-icon"></i>
+
+    <input
+        type="text"
+        id="service-search"
+        class="search-input"
+        placeholder="Αναζήτηση υπηρεσιών..."
+        aria-label="Αναζήτηση υπηρεσιών"
+        autocomplete="off"
+    >
+
+    <div id="service-suggestions" class="service-suggestions" hidden></div>
+</div>
+
+        <!-- Κεντρικό Banner -->
+        <section class="hero">
+
+            <div class="hero-banner">
+
+                <div class="hero-image"></div>
+
+                <div class="hero-content">
+
+                    <h1>Η συντήρηση κάνει τη διαφορά.</h1>
+
+                    <p>Φροντίζουμε τον εξοπλισμό σας.</p>
+
+                    <div class="hero-features">
+
+                        <span>
+                            <i data-lucide="clock"></i>
+                            Άμεση εξυπηρέτηση
+                        </span>
+
+                        <span>
+                            <i data-lucide="shield"></i>
+                            Αξιοπιστία και τεχνογνωσία
+                        </span>
+
+                    </div>
+
+                    <button class="support-button" data-page="request">
+                        ΑΙΤΗΜΑ ΥΠΟΣΤΗΡΙΞΗΣ
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Υπηρεσίες στην αρχική -->
+        <section class="services-section">
+
+            <div class="section-heading">
+                <h2>Οι υπηρεσίες μας</h2>
+            </div>
+
+            <div class="services-list">
+
+                <button class="service-card" data-page="services">
+
+                    <i data-lucide="settings" class="service-icon"></i>
+
+                    <span class="service-content">
+                        <span class="service-title">
+                            Προληπτική συντήρηση
+                        </span>
+
+                        <span class="service-description">
+                            Τακτικός έλεγχος και συντήρηση εξοπλισμού.
+                        </span>
+                    </span>
+
+                    <span class="service-arrow">→</span>
+
+                </button>
+
+                <button class="service-card" data-page="services">
+
+                    <i data-lucide="wrench" class="service-icon"></i>
+
+                    <span class="service-content">
+                        <span class="service-title">
+                            Επισκευή εξοπλισμού
+                        </span>
+
+                        <span class="service-description">
+                            Εργασίες επισκευής και αποκατάστασης εξοπλισμού.
+                        </span>
+                    </span>
+
+                    <span class="service-arrow">→</span>
+
+                </button>
+
+                <button class="service-card" data-page="services">
+
+                    <i data-lucide="square-pen" class="service-icon"></i>
+
+                    <span class="service-content">
+                        <span class="service-title">
+                            Τεχνική διάγνωση
+                        </span>
+
+                        <span class="service-description">
+                            Εντοπισμός και αξιολόγηση τεχνικών προβλημάτων.
+                        </span>
+                    </span>
+
+                    <span class="service-arrow">→</span>
+
+                </button>
+
+                <button class="service-card" data-page="map">
+
+                    <i data-lucide="map-pin" class="service-icon"></i>
+
+                    <span class="service-content">
+                        <span class="service-title">
+                            Σημεία εξυπηρέτησης
+                        </span>
+
+                        <span class="service-description">
+                            Εντοπισμός διαθέσιμων σημείων τεχνικής υποστήριξης.
+                        </span>
+                    </span>
+
+                    <span class="service-arrow">→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Οθόνη Υπηρεσιών -->
+    <main class="page home-container" id="page-services" hidden>
+
+        <section class="services-page">
+<button class="back-button" data-back>
+    <i data-lucide="arrow-left"></i>
+    <span>Πίσω</span>
+</button>
+
+            <h1>Υπηρεσίες Συντήρησης</h1>
+
+            <p class="services-intro">
+                Εξειδικευμένες λύσεις για την ομαλή λειτουργία του εξοπλισμού σας.
+            </p>
+
+            <div class="services-detail-list">
+
+                <!-- Προληπτική συντήρηση -->
+                <div class="services-detail-card">
+
+                    <div class="detail-card-icon">
+                        <i data-lucide="settings"></i>
+                    </div>
+
+                    <h2>Προληπτική συντήρηση</h2>
+
+                    <p>
+                        Προγραμματισμένοι έλεγχοι και εργασίες για την πρόληψη
+                        φθορών και τη διατήρηση της ομαλής λειτουργίας των μηχανημάτων.
+                    </p>
+
+                    <button class="detail-card-button" data-page="request">
+                        Προβολή υπηρεσίας
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+                <!-- Επισκευές -->
+                <div class="services-detail-card">
+
+                    <div class="detail-card-icon">
+                        <i data-lucide="wrench"></i>
+                    </div>
+
+                    <h2>Επισκευές</h2>
+
+                    <p>
+                        Τεχνικές παρεμβάσεις, επισκευές και αντικατάσταση
+                        εξαρτημάτων για την αποκατάσταση της λειτουργίας του εξοπλισμού.
+                    </p>
+
+                    <button class="detail-card-button" data-page="request">
+                        Προβολή υπηρεσίας
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+                <!-- Τεχνική διάγνωση -->
+                <div class="services-detail-card">
+
+                    <div class="detail-card-icon">
+                        <i data-lucide="square-pen"></i>
+                    </div>
+
+                    <h2>Τεχνική διάγνωση</h2>
+
+                    <p>
+                        Έλεγχος της τεχνικής κατάστασης των μηχανημάτων
+                        και αξιολόγηση των απαιτούμενων ενεργειών.
+                    </p>
+
+                    <button class="detail-card-button" data-page="request">
+                        Προβολή υπηρεσίας
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+   <!-- Οθόνη Αιτήματος -->
+<main class="page home-container" id="page-request" hidden>
+
+    <section class="request-page">
+<button class="back-button" data-back>
+    <i data-lucide="arrow-left"></i>
+    <span>Πίσω</span>
+</button>
+
+        <h1>Αίτημα Υποστήριξης</h1>
+
+       <p class="request-intro">
+    Συμπληρώστε τα παρακάτω στοιχεία για να υποβάλετε το αίτημά σας.
+    <span class="required-note">
+        Τα πεδία με <span class="required-star">*</span> είναι υποχρεωτικά.
+    </span>
+</p>
+
+        <!-- Πληροφορίες εξοπλισμού -->
+        <!-- Πληροφορίες εξοπλισμού -->
+<section class="request-section">
+
+    <h2>Πληροφορίες εξοπλισμού</h2>
+
+    <div class="request-field">
+<label for="equipment">
+    Τύπος Εξοπλισμού <span class="required-star">*</span>
+</label>
+        <select id="equipment" name="equipment" required>
+            <option value="" disabled selected>Τύπος Εξοπλισμού</option>
+            <option>Μηχανήματα παραγωγής</option>
+            <option>Ηλεκτρολογικός εξοπλισμός</option>
+            <option>Μηχανολογικός εξοπλισμός</option>
+            <option>Βιομηχανικός αυτοματισμός</option>
+            <option>Άλλο</option>
+        </select>
+    </div>
+
+    <div class="request-field problem-field">
+       <label for="problem">
+    Περιγραφή Προβλήματος <span class="required-star">*</span>
+</label>
+
+        <textarea
+    id="problem"
+    name="problem"
+    placeholder="Περιγράψτε το πρόβλημα..."
+    rows="4"
+    minlength="10"
+    maxlength="500"
+    required
+></textarea>
+<div class="character-counter">
+    <span id="problem-count">0</span>/500 χαρακτήρες
+</div>
+    </div>
+
+</section>
+
+        <!-- Προτεραιότητα -->
+        <section class="request-section">
+
+            <h2>
+    Προτεραιότητα <span class="required-star">*</span>
+</h2>
+
+            <div class="priority-options">
+
+                <label class="priority-option low">
+                    <input type="radio" name="priority" value="low" required>
+                    <span>Χαμηλή</span>
+                </label>
+
+                <label class="priority-option medium">
+                    <input type="radio" name="priority" value="medium">
+                    <span>Μεσαία</span>
+                </label>
+
+                <label class="priority-option high">
+                    <input type="radio" name="priority" value="high">
+                    <span>Υψηλή</span>
+                </label>
+
+            </div>
+
+        </section>
+
+        <!-- Στοιχεία επικοινωνίας -->
+        <section class="request-section">
+
+            <h2>Στοιχεία επικοινωνίας</h2>
+
+            <div class="request-field">
+<label for="name">
+    Ονοματεπώνυμο <span class="required-star">*</span>
+</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Ονοματεπώνυμο"
+oninput="this.value = this.value.replace(/[^a-zA-Zα-ωΑ-ΩάέήίόύώϊϋΐΰΆΈΉΊΌΎΏ\s]/g, '')"
+                    required
+                >
+
+            </div>
+
+            <div class="request-field">
+<label for="email">
+    Email <span class="required-star">*</span>
+</label>
+
+                <input
+    type="email"
+    id="email"
+    name="email"
+    placeholder="Email"
+    maxlength="100"
+    required
+>
+
+            </div>
+
+            <div class="request-field">
+<label for="phone">
+    Τηλέφωνο <span class="required-star">*</span>
+</label>
+               <input
+    type="tel"
+    id="phone"
+    name="phone"
+    placeholder="Τηλέφωνο (10 ψηφία)"
+    inputmode="numeric"
+    pattern="[0-9]{10}"
+    oninput="
+        this.value = this.value.replace(/[^0-9]/g, '');
+        if (this.value.length > 10) {
+            alert('Το τηλέφωνο πρέπει να αποτελείται από ακριβώς 10 ψηφία.');
+            this.value = this.value.slice(0, 10);
+        }
+    "
+    required
+>
+            </div>
+
+        </section>
+
+        <button type="button" class="submit-request-button" id="submitRequest">
+            
+ΥΠΟΒΟΛΗ ΑΙΤΗΜΑΤΟΣ
+        </button>
+
+        <p id="request-message" class="request-message" hidden>
+            Το αίτημά σας καταχωρήθηκε επιτυχώς!
+        </p>
+<!-- Παράθυρο επιβεβαίωσης -->
+<div id="confirmation-modal" class="confirmation-modal" hidden>
+    <div class="confirmation-box" role="dialog" aria-modal="true"
+         aria-labelledby="confirmation-title">
+
+        <div class="confirmation-icon">
+            <i data-lucide="clipboard-check"></i>
+        </div>
+
+        <h2 id="confirmation-title">Επιβεβαίωση αιτήματος</h2>
+
+        <p>
+            Είστε σίγουροι ότι θέλετε να υποβάλετε το αίτημά σας;
+            Ελέγξτε ότι τα στοιχεία που συμπληρώσατε είναι σωστά.
+        </p>
+<div id="confirmation-summary" class="confirmation-summary"></div>
+
+        <div class="confirmation-actions">
+            <button type="button" id="cancel-confirmation">
+                Επιστροφή στη φόρμα
+            </button>
+
+            <button type="button" id="confirm-submission">
+                Επιβεβαίωση υποβολής
+            </button>
+        </div>
+
+    </div>
+</div>
+
+    </section>
+
+</main>
+
+    <!-- Οθόνη Χάρτη -->
+<main class="page home-container" id="page-map" hidden>
+
+    <section class="map-page">
+<button class="back-button" data-back>
+    <i data-lucide="arrow-left"></i>
+    <span>Πίσω</span>
+</button>
+
+       <h1>Σημεία Εξυπηρέτησης</h1>
+
+<p class="map-intro">
+    Εντοπίστε τα διαθέσιμα σημεία τεχνικής υποστήριξης.
+</p>
+
+<!-- Αναζήτηση διεύθυνσης -->
+<div class="map-search">
+
+    <input
+        type="text"
+        id="address-search"
+        placeholder="Πληκτρολογήστε τη διεύθυνσή σας..."
+    >
+
+    <button id="search-address-btn">
+        Αναζήτηση
+    </button>
+
+</div>
+
+<p class="map-search-hint">
+    <i data-lucide="info"></i>
+    Για καλύτερα αποτελέσματα, γράψτε οδό, αριθμό, περιοχή και πόλη.
+    <br>
+    <strong>Παράδειγμα:</strong> Ερμού 10, Σύνταγμα, Αθήνα.
+</p>
+
+<!-- Διαδραστικός χάρτης -->
+<div id="service-map"></div>
+<!-- Σημεία εξυπηρέτησης -->
+<!-- Σημεία εξυπηρέτησης -->
+<div class="map-points">
+
+    <!-- Σημείο 1 -->
+    <div class="map-point" id="map-point-1">
+
+        <img
+            src="images/service-point-1.jpeg"
+            alt="Κτίριο σημείου τεχνικής υποστήριξης 1"
+            class="map-point-image"
+        >
+
+        <div class="map-point-info">
+
+            <h3>Κεντρικό Σημείο Εξυπηρέτησης</h3>
+
+            <p>
+                <i data-lucide="map-pin"></i>
+                Ακαδημίας 58, Αθήνα
+            </p>
+
+            <p>
+                <i data-lucide="phone"></i>
+                210 000 1001
+            </p>
+
+            <div class="map-point-buttons">
+
+    <button class="map-request-btn" data-page="request">
+        Υποβολή Αιτήματος
+    </button>
+
+    <button class="map-directions-btn" data-directions="1">
+        Οδηγίες
+    </button>
+
+</div>
+
+        </div>
+    </div>
+
+    <!-- Σημείο 2 -->
+    <div class="map-point" id="map-point-2">
+
+        <img
+            src="images/service-point-2.jpeg"
+            alt="Κτίριο σημείου τεχνικής υποστήριξης 2"
+            class="map-point-image"
+        >
+
+        <div class="map-point-info">
+
+            <h3>Νότιο Σημείο Εξυπηρέτησης</h3>
+
+            <p>
+                <i data-lucide="map-pin"></i>
+                Λεωφόρος Συγγρού 120, Αθήνα
+            </p>
+
+            <p>
+                <i data-lucide="phone"></i>
+                210 000 1002
+            </p>
+
+            <div class="map-point-buttons">
+
+    <button class="map-request-btn" data-page="request">
+        Υποβολή Αιτήματος
+    </button>
+
+    <button class="map-directions-btn" data-directions="2">
+        Οδηγίες
+    </button>
+
+</div>
+    </div>
+
+</div>
+        </section>
+
+</main>
+    <!-- Κάτω πλοήγηση -->
+    <nav class="bottom-nav">
+
+        <button class="nav-item active" data-page="home">
+            <i data-lucide="house" class="nav-icon"></i>
+            <span class="nav-label">Αρχική</span>
+        </button>
+
+        <button class="nav-item" data-page="services">
+            <i data-lucide="settings" class="nav-icon"></i>
+            <span class="nav-label">Υπηρεσίες</span>
+        </button>
+
+        <button class="nav-item" data-page="request">
+            <i data-lucide="square-pen" class="nav-icon"></i>
+            <span class="nav-label">Αίτημα</span>
+        </button>
+
+        <button class="nav-item" data-page="map">
+            <i data-lucide="map" class="nav-icon"></i>
+            <span class="nav-label">Χάρτης</span>
+        </button>
+
+    </nav>
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

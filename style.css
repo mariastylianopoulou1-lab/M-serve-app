@@ -1,0 +1,1225 @@
+/* ==============================
+   M-SERVE | MAIN STYLING
+================================ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    background: #E8ECF1;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    max-width: 440px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding-bottom: 90px;
+    background: #EFF4F9;
+    color: #183B5B;
+    overflow-x: hidden;
+}
+
+/* ==============================
+   HEADER
+================================ */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    gap: 13px;
+    background: #EFF4F9;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.logo img {
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.logo-text {
+    min-width: 0;
+}
+
+.logo-text h2 {
+    font-size: 25px;
+    font-weight: 500;
+    color: #183B5B;
+    margin-bottom: 5px;
+}
+
+.logo-text p {
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #828282;
+}
+
+.menu-button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    transform: translateY(-7px);
+}
+.menu-button span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: #183B5B;
+    border-radius: 2px;
+}
+
+/* ==============================
+   SEARCH BAR
+================================ */
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 7px 0 30px;
+    padding: 11px 15px;
+    background: #FFFFFF;
+    border: 1px solid #D8E3EE;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(24, 59, 91, 0.03);
+}
+
+.search-icon {
+    color: #183B5B;
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+}
+
+.search-input {
+    width: 100%;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    background: transparent;
+    font-size: 14px;
+    color: #183B5B;
+}
+
+.search-input::placeholder {
+    color: #94A3B8;
+}
+
+/* ==============================
+   PAGE CONTAINER
+================================ */
+
+.home-container {
+    padding: 10px 20px 20px;
+}
+
+/* ==============================
+   HOME HERO
+================================ */
+
+.hero {
+    margin-bottom: 65px;
+}
+
+.hero-banner {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    min-height: 280px;
+    background: #183B5B;
+    box-shadow: 0 2px 4px rgba(24, 59, 91, 0.25);
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    background-image: url("hero.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(24, 59, 91, 0.96) 0%,
+        rgba(24, 59, 91, 0.82) 45%,
+        rgba(24, 59, 91, 0.08) 100%
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 22px 18px;
+    color: #FFFFFF;
+    max-width: 100%;
+}
+
+.hero-content h1 {
+    color: #FFFFFF !important;
+    font-size: 21px;
+    line-height: 1.35;
+    font-weight: bold;
+    max-width: 240px;
+    margin-bottom: 12px;
+}
+
+.hero-content > p {
+    color: #FFFFFF;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.hero-features {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-bottom: 25px;
+}
+
+.hero-features span {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #FFFFFF;
+}
+
+.hero-features svg {
+    width: 22px;
+    height: 22px;
+    color: #F4A261;
+    stroke: #F4A261;
+    stroke-width: 3;
+    flex-shrink: 0;
+}
+
+.support-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60%;
+    min-height: 44px;
+    margin: 0;
+    padding: 12px;
+    background: #FFFFFF;
+    color: #183B5B;
+    border: none;
+    border-radius: 13px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.support-button:hover {
+    background: #DCE8F3;
+}
+
+/* ==============================
+   HOME SERVICES SECTION
+================================ */
+
+.services-section {
+    margin-top: 0;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 23px;
+    font-weight: 600;
+    color: #183B5B;
+}
+
+/* HOME SERVICE GRID */
+
+.services-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+/* HOME SERVICE CARDS */
+
+.service-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    min-height: 130px;
+    padding: 15px 38px 15px 15px;
+    text-align: left;
+    background: #FFFFFF;
+    border: 1px solid #D8E3EE;
+    border-radius: 10px;
+    color: #183B5B;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(24, 59, 91, 0.07);
+}
+
+.service-icon {
+    width: 25px;
+    height: 25px;
+    color: #183B5B;
+    flex-shrink: 0;
+    stroke-width: 2.5;
+}
+
+.service-content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    min-width: 0;
+}
+
+.service-title {
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #111827;
+}
+
+.service-description {
+    display: block;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #7B8794;
+}
+
+.service-arrow {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    font-size: 20px;
+    color: #64748B;
+}
+
+/* ==============================
+   SERVICES PAGE
+================================ */
+
+.services-page {
+    padding: 0 0 20px;
+    margin-top: -10px;
+}
+.services-page h1 {
+    font-size: 25px;
+    line-height: 1.3;
+    color: #183B5B;
+    margin-bottom: 10px;
+}
+
+.services-intro {
+    font-size: 14px;
+    color: #64748B;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.services-detail-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.services-detail-card {
+    background: #FFFFFF;
+    border: 1px solid #D8E3EE;
+    border-radius: 18px;
+    padding: 22px 20px;
+    box-shadow: 0 3px 10px rgba(24, 59, 91, 0.04);
+}
+
+.detail-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: #EAF2F9;
+    margin-bottom: 16px;
+}
+
+.detail-card-icon svg {
+    width: 24px;
+    height: 24px;
+    color: #3478B8;
+}
+
+.services-detail-card h2 {
+    font-size: 19px;
+    line-height: 1.4;
+    color: #183B5B;
+    margin-bottom: 10px;
+}
+
+.services-detail-card p {
+    font-size: 14px;
+    color: #64748B;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.detail-card-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 10px;
+    background: #183B5B;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.detail-card-button:hover {
+    background: #3478B8;
+}
+
+.detail-card-button span {
+    font-size: 18px;
+}
+/* ==============================
+   REQUEST PAGE
+================================ */
+
+.request-page {
+    padding: 0 0 20px;
+    margin-top: -10px;
+}
+
+.request-page h1 {
+    font-size: 25px;
+    line-height: 1.3;
+    color: #183B5B;
+    margin-bottom: 8px;
+}
+
+.request-intro {
+margin-bottom: 18px;
+    font-size: 13px;
+    color: #64748B;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #D8E3EE;
+}
+.request-section {
+    background: #FFFFFF;
+    border: 1px solid #D8E3EE;
+    border-radius: 12px;
+    padding: 13px;
+    margin-bottom: 14px;
+}
+.request-section h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #183B5B;
+    margin-bottom: 17px;
+}
+.request-field {
+    margin-bottom: 8px;
+}
+
+.request-field label {
+    display: block;
+    font-size: 13px;
+    color: #183B5B;
+    margin-bottom: 8px;
+}
+
+.request-field input,
+.request-field select,
+.request-field textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #D8E3EE;
+    border-radius: 10px;
+    background: #FFFFFF;
+    color: #183B5B;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+.request-field input:focus,
+.request-field select:focus,
+.request-field textarea:focus {
+    border-color: #3478B8;
+}
+
+.request-field input::placeholder,
+.request-field textarea::placeholder {
+    color: #94A3B8;
+}
+
+.request-field textarea {
+    resize: vertical;
+    min-height: 100px;
+    line-height: 1.5;
+}
+
+.problem-field {
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    background: transparent;
+}
+.problem-field label {
+    display: block;
+    font-size: 13px;
+    color: #183B5B;
+    margin-bottom: 8px;
+}
+.problem-field textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #D8E3EE;
+    border-radius: 12px;
+    padding: 12px;
+    margin: 0;
+    background: #FFFFFF;
+    outline: none;
+    resize: vertical;
+    min-height: 90px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+}
+.request-field select {
+    appearance: none;
+    padding-right: 35px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23183B5B' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+color: #94A3B8;
+}
+
+/* PRIORITY */
+
+.priority-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.priority-option {
+    position: relative;
+    cursor: pointer;
+}
+
+.priority-option input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.priority-option span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 38px;
+    padding: 8px 4px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+    border: 1px solid transparent;
+}
+.priority-option.low span {
+    background: #D7EACF;
+    color: #376B35;
+}
+
+.priority-option.medium span {
+    background: #FCE1C3;
+    color: #9B5B19;
+}
+
+.priority-option.high span {
+    background: #F8CCCC;
+    color: #B32626;
+}
+
+.priority-option input:checked + span {
+    border: 1px solid #183B5B;
+    box-shadow: 0 0 0 2px rgba(24, 59, 91, 0.12);
+}
+
+/* SUBMIT BUTTON */
+
+.submit-request-button {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    background: #183B5B;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.submit-request-button:hover {
+    background: #3478B8;
+}
+
+.request-message {
+    margin-top: 15px;
+    text-align: center;
+    color: #376B35;
+    font-size: 13px;
+    font-weight: bold;
+}
+/* ==============================
+   OTHER PAGES
+================================ */
+
+.page h1 {
+    color: #183B5B;
+}
+
+/* ==============================
+   BOTTOM NAVIGATION
+================================ */
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 440px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: #FFFFFF;
+    border-top: 1px solid #D8E3EE;
+    z-index: 1000;
+    }
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 25%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    color: #8497AF;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.nav-item svg {
+    width: 24px;
+    height: 24px;
+}
+
+.nav-item.active {
+    color: #183B5B;
+    font-weight: bold;
+}
+
+.nav-item.active svg {
+    color: #183B5B;
+}
+
+/* ==============================
+   HIDDEN PAGES
+================================ */
+
+main.page[hidden] {
+    display: none !important;
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 360px) {
+
+    .logo img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .logo-text h2 {
+        font-size: 22px;
+    }
+
+    .hero-content h1 {
+        font-size: 19px;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    .services-page h1 {
+        font-size: 24px;
+    }
+
+    .services-detail-card {
+        padding: 18px;
+    }
+
+    .services-detail-card h2 {
+        font-size: 17px;
+    }
+
+    .service-card {
+        padding: 12px 35px 12px 12px;
+        min-height: 125px;
+    }
+
+    .service-title {
+        font-size: 14px;
+    }
+}
+/* MAP PAGE */
+
+.map-page {
+    padding: 0 0 20px;
+    margin-top: -10px;
+}
+
+.map-page h1 {
+    font-size: 25px;
+    line-height: 1.3;
+    color: #183B5B;
+    margin-bottom: 10px;
+}
+
+.map-intro {
+    font-size: 13px;
+    color: #64748B;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+#service-map {
+    width: 100%;
+    height: 320px;
+    border-radius: 12px;
+    border: 1px solid #D8E3EE;
+    overflow: hidden;
+    margin-bottom: 20px;
+    z-index: 1;
+}
+
+.map-points {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: relative;
+    z-index: 2;
+}
+.map-point {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+    position: relative;
+    z-index: 2;
+}
+
+.map-point:hover {
+    background-color: #E3ECF5;
+}
+
+.map-point-icon {
+    width: 18px;
+    height: 18px;
+    color: #183B5B;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.map-point-info h3 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #183B5B;
+    margin-bottom: 6px;
+}
+
+.map-point-info p {
+    font-size: 12px;
+    color: #64748B;
+    margin-bottom: 5px;
+}
+/* Κουμπιά υποβολής αιτήματος στον χάρτη */
+
+.map-request-btn {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px 16px;
+
+    background-color: #183B5B;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.map-request-btn:hover {
+    background-color: #183B5B;
+    transform: translateY(-2px);
+}
+
+.map-request-btn:active {
+    transform: translateY(0);
+}
+/* Αναζήτηση διεύθυνσης στον χάρτη */
+
+.map-search {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.map-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 14px;
+
+    border: 1px solid #D8E3EE;
+    border-radius: 10px;
+
+    background: #FFFFFF;
+    color: #183B5B;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+}
+
+.map-search input:focus {
+    border-color: #3478B8;
+    box-shadow: 0 0 0 3px rgba(52, 120, 184, 0.12);
+}
+
+.map-search input::placeholder {
+    color: #94A3B8;
+}
+
+.map-search button {
+    padding: 12px 16px;
+
+    background: #183B5B;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.map-search button:hover {
+    background: #3478B8;
+}
+/* Οδηγίες αναζήτησης διεύθυνσης */
+
+.map-search-hint {
+    margin-top: -10px;
+    margin-bottom: 20px;
+
+    color: #64748B;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.map-search-hint svg {
+    width: 14px !important;
+    height: 14px !important;
+    min-width: 12px;
+    min-height: 12px;
+    stroke-width: 1.8;
+    vertical-align: middle;
+    margin-right: 4px;
+    color: #3478B8;
+}
+.map-search-hint strong {
+    color: #183B5B;
+}
+/* Κάρτες σημείων εξυπηρέτησης */
+
+/* Κάρτες σημείων εξυπηρέτησης */
+
+.map-points {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.map-point {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+
+    padding: 12px;
+    background: #FFFFFF;
+
+    border: 1px solid #D8E3EE;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.map-point-image {
+    width: 110px;
+    height: 110px;
+    min-width: 110px;
+
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.map-point-info {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+}
+
+.map-point-info h3 {
+    color: #183B5B;
+    font-size: 14px;
+    margin: 0 0 10px;
+}
+
+.map-point-info p {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    color: #64748B;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.map-point-info p svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    color: #3478B8;
+}
+
+.map-point .map-request-btn {
+    width: 100%;
+    padding: 9px 8px;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+.map-point-info h3 {
+    color: #183B5B;
+    margin-bottom: 12px;
+}
+
+.map-point-info p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #64748B;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.map-point-info p svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    color: #3478B8;
+}
+/* Παράθυρο επιβεβαίωσης υποβολής */
+.confirmation-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 35, 55, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.confirmation-modal[hidden] {
+    display: none;
+}
+
+.confirmation-box {
+    width: 100%;
+    max-width: 380px;
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 28px 22px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.confirmation-icon {
+    width: 54px;
+    height: 54px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: #EAF2FA;
+    color: #3478B8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.confirmation-icon svg {
+    width: 27px;
+    height: 27px;
+}
+
+.confirmation-box h2 {
+    color: #183B5B;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.confirmation-box p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.confirmation-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.confirmation-actions button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#cancel-confirmation {
+    background: #FFFFFF;
+    color: #183B5B;
+    border: 1px solid #D8E3EE;
+}
+
+#confirm-submission {
+    background: #3478B8;
+    color: #FFFFFF;
+    border: none;
+}
+
+#confirm-submission:hover {
+    background: #183B5B;
+}
+.confirmation-summary {
+    background: #EFF4F9;
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 20px;
+    text-align: left;
+    color: #183B5B;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.confirmation-summary strong {
+    color: #183B5B;
+}
+/* Κουμπί επιστροφής */
+.back-button {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    background: #E5EFF8;
+    border: none;
+    color: #183B5B;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 10px 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+.back-button svg {
+    width: 19px;
+    height: 19px;
+    stroke-width: 2.5;
+}
+
+.back-button:hover {
+    background: #D8E8F5;
+}
+.back-button svg {
+    width: 18px;
+    height: 18px;
+}
+
+.back-button:hover {
+    color: #183B5B;
+}
+.required-star {
+    color: #E05252;
+    font-weight: 700;
+}
+.required-note {
+    display: block;
+    font-size: 11px;
+    color: #64748B;
+    margin-top: 5px;
+    font-weight: 400;
+}
+.character-counter {
+    text-align: right;
+    font-size: 11px;
+    color: #64748B;
+    margin-top: 5px;
+    font-weight: 400;
+}
+/* ΚΟΥΜΠΙΑ ΣΗΜΕΙΩΝ ΕΞΥΠΗΡΕΤΗΣΗΣ */
+
+.map-point-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.map-point-buttons button {
+    flex: 1;
+    min-width: 0;
+    height: 36px;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.map-point-buttons .map-request-btn {
+    margin-top: 0;
+white-space: nowrap;
+font-size: 11px;
+}
+
+.map-directions-btn {
+    background: #FFFFFF;
+    color: #183B5B;
+    border: 1px solid #183B5B;
+}
+/* ΠΡΟΤΑΣΕΙΣ ΑΝΑΖΗΤΗΣΗΣ ΥΠΗΡΕΣΙΩΝ */
+
+.search-container {
+    position: relative;
+}
+
+.service-suggestions {
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+    width: 100%;
+    background: #FFFFFF;
+    border: 1px solid #D8E3EE;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(24, 59, 91, 0.10);
+    z-index: 100;
+    overflow: hidden;
+}
+
+.service-suggestions[hidden] {
+    display: none;
+}
+
+.service-suggestion {
+    display: block;
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    background: #FFFFFF;
+    color: #183B5B;
+    text-align: left;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.service-suggestion:hover {
+    background: #EFF4F9;
+}
